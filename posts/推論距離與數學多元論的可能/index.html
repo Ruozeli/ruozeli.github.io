@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 8.1.2">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+  <meta name="google-site-verification" content="true">
+
+<link rel="stylesheet" href="/css/main.css">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=JetBrains+Mono:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap&subset=latin,latin-ext">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"ruozeli.github.io","root":"/","images":"/images","scheme":"Pisces","darkmode":false,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"Searching...","empty":"We didn't find any results for the search: ${query}","hits_time":"${hits} results found in ${time} ms","hits":"${hits} results found"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="由 Greg Egan 《閃光》引發的數學哲學思考。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="推論距離與數學多元論的可能">
+<meta property="og:url" content="https://ruozeli.github.io/posts/%E6%8E%A8%E8%AB%96%E8%B7%9D%E9%9B%A2%E8%88%87%E6%95%B8%E5%AD%B8%E5%A4%9A%E5%85%83%E8%AB%96%E7%9A%84%E5%8F%AF%E8%83%BD/index.html">
+<meta property="og:site_name" content="若則理のBlog">
+<meta property="og:description" content="由 Greg Egan 《閃光》引發的數學哲學思考。">
+<meta property="og:locale" content="en_US">
+<meta property="article:published_time" content="2026-12-03T16:00:00.000Z">
+<meta property="article:modified_time" content="2026-12-04T13:10:36.869Z">
+<meta property="article:author" content="若則理">
+<meta property="article:tag" content="math">
+<meta property="article:tag" content="philosophy">
+<meta property="article:tag" content="reading">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://ruozeli.github.io/posts/%E6%8E%A8%E8%AB%96%E8%B7%9D%E9%9B%A2%E8%88%87%E6%95%B8%E5%AD%B8%E5%A4%9A%E5%85%83%E8%AB%96%E7%9A%84%E5%8F%AF%E8%83%BD/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"en","comments":true,"permalink":"https://ruozeli.github.io/posts/%E6%8E%A8%E8%AB%96%E8%B7%9D%E9%9B%A2%E8%88%87%E6%95%B8%E5%AD%B8%E5%A4%9A%E5%85%83%E8%AB%96%E7%9A%84%E5%8F%AF%E8%83%BD/","path":"posts/推論距離與數學多元論的可能/","title":"推論距離與數學多元論的可能"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>推論距離與數學多元論的可能 | 若則理のBlog</title>
+  
+
+
+
+
+
+
+
+
+  
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  
+
+
+
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+  
+
+  <script class="next-config" data-name="enableMath" type="application/json">false</script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.18.4/katex.min.css" integrity="sha256-GAwtd9Q019pR1mJcUKlk1P1v29ubyHlqCgFsMMSZMfs=" crossorigin="anonymous">
+  <script class="next-config" data-name="katex" type="application/json">{"copy_tex_js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.18.4/contrib/copy-tex.min.js","integrity":"sha256-xXHEm1IMuOkEAoczgoayF4Pjm0dmYLi1bZ4cA37q6v8="}}</script>
+  <script src="/js/third-party/math/katex.js" defer></script>
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<!-- hexo injector head_end start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css" integrity="sha512-fHwaWebuwA7NSF5Qg/af4UeDx9XqUpYpOGgubo3yWu+b2IQR4UeQwbb42Ti7gVAjNtVoI/I9TEoYeu9omwcC6g==" crossorigin="anonymous" referrerpolicy="no-referrer" /><!-- hexo injector head_end end --></head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="Search" role="button">
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">若則理のBlog</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">der Ursprung</p>
+  </div>
+
+  <div class="site-nav-toggle" aria-label="Toggle navigation bar" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>About</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>Tags</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-layer-group fa-fw"></i>Categories</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a></li><li class="menu-item menu-item-nonsense"><a href="/nonsense/" rel="section"><i class="fa fa-spider fa-fw"></i>Nonsense</a></li>
+  </ul>
+</nav>
+
+
+
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          Table of Contents
+        </li>
+        <li class="sidebar-nav-overview">
+          Overview
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+  <p class="site-author-name" itemprop="name">若則理</p>
+  <div class="site-description" itemprop="description">「捜して欲しいんだ。—私を。本当の、ね」</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">172</span>
+          <span class="site-state-item-name">posts</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">23</span>
+        <span class="site-state-item-name">categories</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">40</span>
+        <span class="site-state-item-name">tags</span></a>
+      </div>
+  </nav>
+</div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="en">
+    <link itemprop="mainEntityOfPage" href="https://ruozeli.github.io/posts/%E6%8E%A8%E8%AB%96%E8%B7%9D%E9%9B%A2%E8%88%87%E6%95%B8%E5%AD%B8%E5%A4%9A%E5%85%83%E8%AB%96%E7%9A%84%E5%8F%AF%E8%83%BD/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="若則理">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="若則理のBlog">
+      <meta itemprop="description" content="「捜して欲しいんだ。—私を。本当の、ね」">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="推論距離與數學多元論的可能 | 若則理のBlog">
+      <meta itemprop="description" content="由 Greg Egan 《閃光》引發的數學哲學思考。">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          推論距離與數學多元論的可能
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+
+      <time title="Created: 2026-12-04 00:00:00" itemprop="dateCreated datePublished" datetime="2026-12-04T00:00:00+08:00">2026-12-04</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">In</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Writing/" itemprop="url" rel="index"><span itemprop="name">Writing</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-item" title="Views" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">Views: </span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+</div>
+
+            <div class="post-description">由 Greg Egan 《閃光》引發的數學哲學思考。</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>前些天聽說黎曼猜想被AI用20多萬頁證出來（雖然事後知道這個頁數不過是個玩笑）後瞎想了一堆數學哲學方面的問題，今天讀到 Greg Egan 的短篇小說《閃光》，發現當時想到的可能性原來早就被寫成科幻小說的設定了……雖然是科幻小說（我對科幻有種習慣性的鄙夷），但這篇寫得實在是精妙，就算當作一個純粹的思維實驗也能提供很大反思空間，其中對數學本質的問題探討更是有相當的啟發性，可以推薦給所有對數學哲學有興趣的讀者。下面是我基於這篇小說產生的對數學多元論的思考。</p>
+<p>核心想法其實很簡單，根據哥德爾不完全性定理，形式系統中存在（有限步之內）不可判定的命題，因而可以人為決定這一命題的真值並將其加入到系統之中，從而產生自然數的標準和非標準兩個模型。直觀上看，後者會在無限步的推理下導出矛盾（即它是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ω</mi></mrow><annotation encoding="application/x-tex">\omega</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">ω</span></span></span></span>-不一致），但由於形式語言不能接受無限長度的推導，在一階邏輯的框架下必然不可能表述出兩個模型之間的差別，所以兩者必須被視為同等客觀的（要想決定唯一的標準模型，就必須藉助二階邏輯）。兩個模型在近處（日常使用的算術）表現得完全一致，但在遠端（數軸的無窮遠處）卻會發生「分岔」，這一現象引出了數學多元論的可能：或許我們的自然數學只在局部微小量級下具有普遍適用的必然性和唯一性，但在宏觀量級下卻會區分出無窮無盡的多樣結構；而引發多元分岔的臨界點總是一些（有限步之內）不可判定的命題，所以這種無窮遠處發生的分岔不可能導致實際使用中的矛盾。</p>
+<p>依照這個基本思路，很自然會想到可以把「無限」這個條件減弱，從而讓這種多元論得到進一步推廣。如果把計算效率納入考量，那麼很明顯原則上的可判定性不能等同於計算上可判定，如果檢驗一個證明的計算長度超過了物理可計算的客觀限度，那麼這個計算上不可判定的命題就會與原則上不可判定的命題具有相同的特性。採用一個空間隱喻，從公理出發證明或證否某個數學命題的路徑長度可能嚴格超過了物理上可能的距離〔儘管我們在這裡說的路徑和距離的確有些含糊其辭：證明論似乎更關心能行與否，而非具體實現難度的連續層級；此外，採用不同的理論視角有可能將一個過於臃腫的證明精簡到可讀的形式，因此證明路徑的長度不是絕對的而取決於數學社群採納何種證明方式——在可計算與不可計算之間似乎總是存在迴旋的餘地，而不像能行性的閾值那樣無可非議〕，那麼相對於我們身處的物理世界而言，這類數學命題就是不可達的。從實用角度看，也可以說這些命題是無意義的，因為即使數學真的決定了物理規律，這些量級過大的數學命題的真值對物理世界也不會產生任何影響。這使得數學可以在一個更低的層次上就是多元的，兩套不同的數學體系在邏輯推演層面間隔了超乎計算可能性的距離，於是能保持互不干涉的獨立和同等的「真實性」。</p>
+<p>而 Egan 在這裡的設想相當於是更為激進地減弱了條件，從物理不可計算轉變為僅僅是在已過去的物理時間內尚未受到檢驗。矛盾被拉到計算可及之處，兩套數學在一個現實的區域發生干涉，於是我們完全可以計算出它們互相滲透的實際邊界，甚至通過一個計算/檢驗行為來將邊界切實地往某個方向推移，藉此改變物理規律本身。當然，這一點依賴於兩個預設：(1)數學被還原為物理事件的派生物，一個數學命題獲得真值僅當它得到某個物理系統的檢驗，從而「計算」這一特定的物理事件不僅是驗證同時也是生產了所驗證的數學真理（這也就是 Egan 所謂的反柏拉圖主義數學）；(2)數學作為形式框架預先決定了物理規律，物理事件的發生應當符合數學層面的一致性，所以當數學本身（通過被物理事件生產）遭到改變時，真實的物理狀況也會隨之發生改變；依照 Egan 的描述，數學真理對物理現實產生的影響似乎同樣受到物理規律的制約而並不是超距作用（由於兩種數學都不否認相對論效應，從數學發生更改所造成的反作用傳達時間可以推斷出對方就在不遠處）。</p>
+<p>很容易看出，在這兩個前提之間存在一種不自然的扭曲。如果數學只是事件性地被生產的派生物，那麼它的邏輯次序就應該添列於物理現實之後，而物理事件的發生就僅僅是「發生」而已，不可能預先統攝到數學普遍一致的規則之下（除非藉助主體先驗形式的認知修正）。反之，如果數學先於物理現實並決定了物理規律，那麼它自身的存在性基礎又會是什麼？這個問題迫使我們回到了被 Egan 否決的柏拉圖主義。在前一種情況下，數學就是邏輯推演層面的數學本身，而在後一種情況下，數學成為了物理規律（甚至預設了規律的存在性！）的代名詞。但什麼能保證數學與物理規律的相互匹配？邏輯上的簡潔一致性或許能夠充當一個跳板，物質世界向均一化運動的趨勢恰巧符合於數學中極簡的邏輯準則（極小作用量），於是就可以藉助先驗形式來避免主體相關模式的引入——這是一種可能的解釋。但 Egan 在這裡假設的恰恰就是數學平面上的邏輯褶皺、一處撕裂秩序的奇點，我們怎麼能知道連續均勻的物質宇宙在哪些部分遵照這一種數學，而在其他部分遵照另一種數學呢？務必注意，計算這一物理事件絕不是單純的，我們如何分辨「在對側數學中計算正確」和「在本側數學中犯了計算錯誤」呢？一臺計算機同時受到兩種數學、從而兩種矛盾的自然規律的作用，它卻能夠保持穩態甚至進行計算，這本就是一件不可思議的事。</p>
+<p>對此，我的評價是反柏拉圖主義反得不徹底，或者說這是半拉子的物理主義。如果採納嚴格的物理主義觀點，那麼數學與其說存在，不如說只是一種實用的虛構；數學是物理現實在（演化適應形成的）主體認知形式中的表現——而非物理現實是先存的數學在外部世界的表現。在這種理解下，或者數學僅僅是人類主體對世界不完整的表象，或者數學完美貼合於物理規律本身，但人類對其只能對其達成片面的、不完整的認識。Egan 的構想試圖騎跨兩種數學，於是，數學時而是主體在邏輯層面做出的不關涉現實的推想〔當然可以說神經元的某些關聯模式在無主體的情況下實現了某個數學命題，但這種並非相對於主體的命題是無所謂遠近的，它只是單純的物理現象，無法被投射到由邏輯鄰接關係決定的空間次序中〕，時而又是宇宙自身的規劃藍圖，而物理主義的真實內核與其說是拒斥數學的獨立實存，不如說恰恰應該是對這兩種數學的嚴格劃分。</p>
+<p>且看 Egan 在小說中是如何解釋數學中不一致性的起因的：在大爆炸發生時基本粒子來不及規劃出統一完整、沒有矛盾的數學系統，於是草率地讓某些數學上不一致的物理事實得到發生——這簡直是一種過於粗糙的擬人論。實際上並沒有一個依照預定意圖推動事件發生的宇宙設計者，如果物理事實恰好以這種而非那種方式發生，或者不必然以某種形式發生，那我們就會採用另一種截然不同的數學解釋或是乾脆引入偶然性和概率。數學解釋與真實的規律之間不存在嚴格的匹配，邏輯推演的層面與物理發生的層面不存在實際的交互，從而數學對無窮的虛構也會得到解決——這就是嚴格物理主義做出的答復，對數學概念無限制的空間化處理，以及數學-物理的樸素類比被預先宣判為無效。這裡還是沒有排除宇宙均一化運動的可能，宇宙在最初時刻的物理規律可以是各向異性的，但在後續演化過程中逐漸歸於同一，這樣一來，物理規律（從而數學）的改變或者局部不連續性就成為可能；但這種不連續性是物理空間的不連續而非數學空間的邏輯性間斷，從兩種外部環境出發選擇不同公理可以構造出不同的數學系統，但這些系統互相平行，即使在一個系統內被視為矛盾的命題在另一個系統中充當公理，兩者自身內部的自恰不可能交互影響，更不可能呈現抗衡之勢。在描繪出兩種數學共存並相互滲透的地圖之時，Egan 已經使數學具備了物理對象的物質屬性，從而不自覺地落入了柏拉圖主義的陷阱。</p>
+<p>不論如何，Egan 的構想終究揭示了既非嚴格物理主義亦非柏拉圖主義的折中道路勢必會面臨的困局：它必須解釋為何數學既是在粗糙且局部的物理現實中歸納總結而生，卻又能連貫一致地表達出宇宙全局的構成規則；它認為宇宙和數學能夠交互表現，那麼就必須闡明這種交互表現所依賴的中介——採用擬人化的說法，這可能就是在指涉某種更深層次的設計意圖，難免會倒向神學。反過來，我認為真正的柏拉圖主義也不會造成問題，因為困局的關鍵是要解決邏輯上一致的數學和單純的物理發生之間的關係，而柏拉圖主義給出的答案是：它們之間不必存在關係。數學是物理宇宙之外獨立自存、超時空的對象，而人類借助數學對物理世界的描述僅限於取用其中的極小部分。宇宙可能是這樣的，也可能是那樣的；邏輯可能是這樣的，也可能是那樣的，但是只要存在既定的形式（我們的認知機能要求存在形式），就沒有一種存在樣態脫離於數學的研究范圍。因此，柏拉圖主義數學標劃的范圍恰恰就是全部可能性（模態）形式的范圍，我們所熟悉的邏輯推理準則並不擁有絕對效力，而只是對特殊價值的認可，即我們的世界和我們的心智就是以這種特定形式建構而成的。就其本質而言，柏拉圖主義乃是一種模態實在論；柏拉圖主義的數學，意指的不是數學對象的客觀實在，而是數學理論和元理論構成的體系的客觀實在，數學家居住在這個體系、這個結構當中。</p>
+<p>Egan 認為非標準模型的存在是反駁柏拉圖主義的有效例證，但其實不論標準模型還是非標準模型，都只是被一個更廣大的元數學囊括在內的單個部分，而這個不可窮盡的、無外部的元數學不再與其他事物相關聯，所以必然是柏拉圖意義下獨立自存的，其每一個細小的組分作為巨大結構的磚瓦，自然也會有各自的實在性。數學系統的多元性不是一個令人困擾的問題，整個集合論宇宙中含有無數種平行的、部分重疊、部分散開、在本體論上同等實在的模型，它們被排列在一種清晰的分類秩序內構成宏偉的譜系，並為一個置於頂端的視點（錐頂）所透視。這個視點，也就是我們在偶然的實踐歷史中發展出的這套數學語言——以更加暗示性的說法，我們可以稱之為與自然數學相對的人造數學——換一種新的語言，就有可能從另一個角度，揭示出數學整體的另一幅圖像。</p>
+<p>在此我所敘述的這種觀點可能太過哲學化，而缺乏數學上的實質性證據。採用這種理解的主要目的是為了與傳統觀念下絕對靜止、永恆不變的數學真理觀形成對抗，我認為這是一種根深蒂固的誤解（正如認定邏輯形式一成不變一樣）。但多元論對數學實踐來說一般是不會產生影響的，因為主流數學所認定的有價值或「符合審美」的數學基本上還是那些最自然的經典主題，同時集合論的前沿發展似乎難以表明一些另類系統的真正重要性。另一個問題是：發展一種新的數學理論時，我們究竟是在發現一些全新的數學對象，還是在提供審視經典數學對象的一種新視角？非歐幾何屬於前者，而非標準分析或許屬於後者，這正是前者被納入主流數學而後者在主流分析學中沒有受到重視的緣故。這給我們的提示是：或許有價值的數學對象是單一的，而審視的視角則是多元的，它在看似已經清晰明瞭的對象局部再次展開更微小的細節、充滿活力的褶子——問題在於，人們並沒有充分的理由去挖掘、理解這些細節。而主流數學偏好的往往是方法，即一種快速、精準的問題拆除術，對於這種研究方式來說，對象——而非對象多樣的存在方式——才是重要的。主流數學與對數學基礎和數學本性的探究，這兩個平面似乎也處在無可奈何的非交互狀態之中，也許某些新的時代態勢將帶來轉機。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/math/" rel="tag"># math</a>
+              <a href="/tags/reading/" rel="tag"># reading</a>
+              <a href="/tags/philosophy/" rel="tag"># philosophy</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/posts/Gamma_function/" rel="prev" title="Gamma 函數的一種自然推導">
+                  <i class="fa fa-angle-left"></i> Gamma 函數的一種自然推導
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">若則理</span>
+  </div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="Total Visitors">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="Total Views">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+  <div class="powered-by">Powered by <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/pisces/" rel="noopener" target="_blank">NexT.Pisces</a>
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="back-to-top" role="button" aria-label="Back to top">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
